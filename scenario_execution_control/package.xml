@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <package format="3">
   <name>scenario_execution_control</name>
-  <version>1.9.0</version>
+  <version>1.10.0</version>
   <description>Scenario Execution Control</description>
   <author>Intel Labs</author>
   <author email="fred-labs@mailbox.org">Frederik Pasch</author>
@@ -13,6 +13,7 @@
   <exec_depend>scenario_execution_interfaces</exec_depend>
   <exec_depend>std_srvs</exec_depend>
   <exec_depend>scenario_execution</exec_depend>
+  <exec_depend>python3-pexpect</exec_depend>
 
   <depend>rclpy</depend>
 
